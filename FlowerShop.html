@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>متجر عبير الورد</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- القسم الأول: عنوان الموقع وقائمة التنقل -->
+  <div>
+    <h1>متجر عبير الورد</h1>
+    <p>أهلاً بكم في متجرنا الإلكتروني لبيع وتنسيق أجمل أنواع <strong>الورود الطبيعية</strong> والهدايا الفاخرة لكل مناسباتكم.</p>
+    <hr>
+    <ul>
+      <li><a href="#about">عن المتجر</a></li>
+      <li><a href="#gallery">أنواع الزهور</a></li>
+      <li><a href="#prices">الأسعار والألوان</a></li>
+      <li><a href="#order">اطلب الآن</a></li>
+    </ul>
+  </div>
+
+  <!-- القسم الثاني: نبذة عن المتجر -->
+  <div id="about">
+    <h2>عن المتجر</h2>
+    <p>نوفر لكم باقات ورد طبيعية منسقة بعناية فائقة لتناسب <em>جميع الأذواق والمناسبات</em>. نتميز بالتوصيل السريع داخل المملكة وتنوع الألوان بين الأحمر، الأبيض، الوردي، والأصفر.</p>
+  </div>
+
+  <!-- القسم الثالث: معرض الصور وأنواع الزهور -->
+  <div id="gallery">
+    <h2>أنواع الزهور المتوفرة</h2>
+    <img src="images/red_rose.jpg" alt="ورد جوري أحمر" width="220">
+    <img src="images/tulips.jpg" alt="توليب وردي" width="220">
+    <img src="images/lily.jpg" alt="زنبق أبيض" width="220">
+
+    <h3>نصائح للعناية بالورد</h3>
+    <ol>
+      <li>قص أطراف السيقان بشكل مائل.</li>
+      <li>تغيير الماء في المزهرية كل يومين.</li>
+      <li>وضع الورد في مكان بارد بعيداً عن أشعة الشمس المباشرة.</li>
+    </ol>
+  </div>
+
+  <!-- القسم الرابع: جدول الأسعار والألوان -->
+  <div id="prices">
+    <h2>جدول الأسعار والألوان (بالدينار الأردني)</h2>
+    <table>
+      <caption>قائمة أسعار الباقات المتوفرة</caption>
+      <thead>
+        <tr>
+          <th>نوع الزهرة</th>
+          <th>الألوان المتوفرة</th>
+          <th>السعر</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>جوري هولندي</td>
+          <td>أحمر، أبيض، وردي</td>
+          <td>15 دينار أردني</td>
+        </tr>
+        <tr>
+          <td>توليب طبيعي</td>
+          <td>أصفر، بنفسجي، وردي</td>
+          <td>20 دينار أردني</td>
+        </tr>
+        <tr>
+          <td>زنبق (ليليوم)</td>
+          <td>أبيض نقي</td>
+          <td>18 دينار أردني</td>
+        </tr>
+        <tr>
+          <td>باقة مشكلة فاخرة</td>
+          <td>أحمر وأبيض ووردي</td>
+          <td>30 دينار أردني</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="2">خدمة التوصيل داخل عمان</td>
+          <td>3 دينار أردني</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <!-- القسم الخامس: نموذج الطلب والتواصل -->
+  <div id="order">
+    <h2>نموذج الطلب والاستفسار</h2>
+    <form>
+      <fieldset>
+        <legend>معلومات العميل والطلب</legend>
+
+        <label for="customerName">الاسم الكامل:</label><br>
+        <input type="text" id="customerName" name="customerName"><br><br>
+
+        <label for="email">البريد الإلكتروني:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="flowerType">نوع الزهرة المطلوبة:</label><br>
+        <select id="flowerType" name="flowerType">
+          <option value="rose">جوري هولندي</option>
+          <option value="tulip">توليب طبيعي</option>
+          <option value="lily">زنبق أبيض</option>
+          <option value="mixed">باقة مشكلة فاخرة</option>
+        </select><br><br>
+
+        <label>اللون المفضل:</label><br>
+        <input type="radio" id="red" name="color" value="red">
+        <label for="red">أحمر</label>
+        <input type="radio" id="pink" name="color" value="pink">
+        <label for="pink">وردي</label>
+        <input type="radio" id="white" name="color" value="white">
+        <label for="white">أبيض</label>
+        <input type="radio" id="yellow" name="color" value="yellow">
+        <label for="yellow">أصفر</label><br><br>
+
+        <label for="message">تفاصيل إضافية أو رسالة الإهداء:</label><br>
+        <textarea id="message" name="message" rows="4" cols="35"></textarea><br><br>
+
+        <input type="submit" value="إرسال الطلب">
+        <input type="reset" value="مسح الحقول">
+      </fieldset>
+    </form>
+  </div>
+
+  <!-- تذييل الصفحة -->
+  <div>
+    <footer>
+      <p>جميع الحقوق محفوظة © 2026 متجر عبير الورد</p>
+      <p> الرقم الجامعي :22525255031
+        الاسم:مرح عبد الجليل 
+      </p>
+    </footer>
+  </div>
+
+</body>
+</html>
